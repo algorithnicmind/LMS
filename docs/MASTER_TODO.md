@@ -20,7 +20,7 @@ Legend: [ ] = pending, [x] = done
 
 ## Phase 1 - Landing Page + Auth + RBAC
 
-- [ ] **Landing page**: hero section with staggered text reveal + CTAs
+- [x] **Landing page**: hero section with staggered text reveal + CTAs
 - [ ] **3D animated background**: `ThreeHeroCanvas` (lazy-loaded) + `AnimatedBackground` fallback (gradient/particles)
 - [ ] Landing sections: animated stats, features grid (scroll reveals), course showcase, footer
 - [ ] **Animated auth pages**: login + register with motion enter, focus rings, error shake, loading button states
