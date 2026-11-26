@@ -4,9 +4,9 @@
 
 ## Current Position
 
-- **Phase:** Phase 1 - Landing Page + Auth + RBAC
-- **Last completed step:** Step 12 - Motion primitives + ReducedMotionContext
-- **Next step:** Landing page: hero + animated 3D background
+- **Phase:** Phase 0 - Project Setup
+- **Last completed step:** Step 9 - Health endpoint `GET /health/`
+- **Next step:** Step 6 - Create `frontend/` React + Vite app
 
 ---
 
@@ -19,13 +19,13 @@
 | 3 | Activate venv + install Django packages | Done |
 | 4 | Create Django project (`django-admin startproject config .`) | Done |
 | 5 | Connect PostgreSQL (Neon, `.env`) | Done |
-| 6 | Create `frontend/` React + Vite app | Done |
-| 7 | Add `requirements.txt`, `.env.example`, root `.gitignore` | Done |
-| 8 | CORS config for Vite origin (`django-cors-headers`) | Done |
+| 6 | Create `frontend/` React + Vite app | Pending |
+| 7 | Add `requirements.txt`, `.env.example`, root `.gitignore` | Pending |
+| 8 | CORS config for Vite origin (`django-cors-headers`) | Pending |
 | 9 | Health endpoint `GET /health/` | Done |
-| 10 | Tailwind CSS v4 + design tokens | Done |
-| 11 | Framer Motion + Three.js install | Done |
-| 12 | Motion primitives + ReducedMotionContext | Done |
+| 10 | Tailwind CSS v4 + design tokens | Pending |
+| 11 | Framer Motion + Three.js install | Pending |
+| 12 | Motion primitives + ReducedMotionContext | Pending |
 
 ## Phase 1 - Landing Page + Auth + RBAC
 
